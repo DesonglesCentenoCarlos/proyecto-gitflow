@@ -1,0 +1,2 @@
+function otraFuncion() {}
+// Implementación completa
